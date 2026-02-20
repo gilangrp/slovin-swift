@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		563C4CB22F3B3807006D475F /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 563C4CB12F3B3807006D475F /* FirebaseFirestore */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5674A0152F35DDF700E7221E /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				563C4CB22F3B3807006D475F /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +117,7 @@
 			);
 			name = slovin;
 			packageProductDependencies = (
+				563C4CB12F3B3807006D475F /* FirebaseFirestore */,
 			);
 			productName = slovin;
 			productReference = 5674A0072F35DDF500E7221E /* slovin.app */;
@@ -195,6 +201,9 @@
 			);
 			mainGroup = 56749FFE2F35DDF500E7221E;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				563C4CB02F3B3807006D475F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5674A0082F35DDF500E7221E /* Products */;
 			projectDirPath = "";
@@ -558,6 +567,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		563C4CB02F3B3807006D475F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		563C4CB12F3B3807006D475F /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 563C4CB02F3B3807006D475F /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 56749FFF2F35DDF500E7221E /* Project object */;
 }
