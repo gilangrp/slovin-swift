@@ -26,6 +26,15 @@ struct HomeView: View {
                 }
                 .padding(.horizontal)
 
+                Image("mental-health")
+                    .resizable()
+                    .scaledToFit()
+                    .frame(height: 204)
+                    .cornerRadius(16)
+                    .frame(maxWidth: .infinity)
+                    .padding(.horizontal)
+                    
+                
                 // Quote of the day
                 VStack(alignment: .leading, spacing: 12) {
                     Image(systemName: "quote.opening")
